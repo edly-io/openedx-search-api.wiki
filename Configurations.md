@@ -20,7 +20,7 @@ MEILISEARCH_INDEX_PREFIX = "meilisearch_"
 MEILISEARCH_MASTER_API_KEY = "masterKey"
 
 # Specify the search engine driver to use Meilisearch
-SEARCH_ENGINE = "django_search_backend.drivers.meilisearch.MeiliSearchEngine"
+SEARCH_ENGINE = "openedx_search_api.drivers.meilisearch.MeiliSearchEngine"
 ```
 
 ## Rules-Based Tokens
