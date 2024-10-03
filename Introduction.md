@@ -1,7 +1,7 @@
 ![Testing](https://github.com/qasimgulzar/openedx-search-api/actions/workflows/testing.yml/badge.svg)![PyLint](https://github.com/qasimgulzar/openedx-search-api/actions/workflows/pylint.yml/badge.svg)
-# Django Search Integration
+# Openedx Search Integration
 
-Welcome to the **Django Search** project! This implementation supports multiple search engines and is configured to use
+Welcome to the **Openedx Search** project! This implementation supports multiple search engines and is configured to use
 **Meilisearch** by default.
 
 - [Installation](https://github.com/qasimgulzar/openedx-search-api/wiki/Integration)
